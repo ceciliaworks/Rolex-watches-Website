@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROLEX | Luxury Watches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="ROLEX home">
+          <i class="fa-regular fa-clock"></i>
+          <span>ROLEX</span>
+        </a>
+
+        <div class="nav-links">
+          <a class="active" href="#home">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#products">Products</a>
+          <a href="#new">New</a>
+        </div>
+
+        <div class="nav-icons" aria-label="Utility actions">
+          <button type="button" id="themeToggle" aria-label="Theme"><i class="fa-regular fa-sun"></i></button>
+          <button type="button" id="cartToggle" aria-label="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-social" aria-hidden="true">
+              <span>Instagram</span>
+              <span>Twitter</span>
+              <span>Facebook</span>
+            </div>
+
+            <h1>NEW WATCH<br>COLLECTIONS B720</h1>
+            <p>Latest arrival of the new imported watches of the B720 series, with a modern and resistant design.</p>
+            <span class="price">$1245</span>
+            <div class="button-row">
+              <a href="#story" class="button button-light">Discover</a>
+              <button class="button button-dark add-to-cart" type="button" data-product="COLLECTIONS B720">ADD TO CART</button>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Featured watch image">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/home.png" alt="Luxury black and gold watch">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <h2 class="section-title">FEATURED</h2>
+        <div class="cards-3">
+          <article class="watch-card watch-card--active">
+            <span class="vertical-tag">SALE</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/featured1.png" alt="Jazzmaster watch">
+            <h3>JAZZMASTER</h3>
+            <div class="amount">$1050</div>
+            <button class="button add-to-cart" type="button" data-product="JAZZMASTER">ADD TO CART</button>
+          </article>
+
+          <article class="watch-card">
+            <span class="vertical-tag">SALE</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/featured2.png" alt="Ingersoll watch">
+            <h3>INGERSOLL</h3>
+            <div class="amount">$250</div>
+          </article>
+
+          <article class="watch-card">
+            <span class="vertical-tag">SALE</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/featured3.png" alt="Rose Gold watch">
+            <h3>ROSE GOLD</h3>
+            <div class="amount">$890</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="offset-image">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/story.png" alt="Brown strap watch">
+          </div>
+
+          <div class="section-intro">
+            <span class="eyebrow">OUR STORY</span>
+            <h2>Inspirational Watch of this year</h2>
+            <p>The latest and modern watches of this year, is available in various presentations in this store, discover them now.</p>
+            <a href="#products" class="button button-dark">Discover</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <h2 class="section-title">PRODUCTS</h2>
+        <div class="products-grid">
+          <article class="product-card">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/product1.png" alt="Spirit rose watch">
+            <h3>SPIRIT ROSE</h3>
+            <div class="amount">$1500</div>
+            <button class="bag-button add-to-cart" type="button" data-product="SPIRIT ROSE" aria-label="Add Spirit rose to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+          </article>
+
+          <article class="product-card">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/product2.png" alt="Khaki pilot watch">
+            <h3>KHAKI PILOT</h3>
+            <div class="amount">$1350</div>
+            <button class="bag-button add-to-cart" type="button" data-product="KHAKI PILOT" aria-label="Add Khaki pilot to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+          </article>
+
+          <article class="product-card">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/product3.png" alt="Jubilee black watch">
+            <h3>JUBILEE BLACK</h3>
+            <div class="amount">$870</div>
+            <button class="bag-button add-to-cart" type="button" data-product="JUBILEE BLACK" aria-label="Add Jubilee black to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+          </article>
+
+          <article class="product-card">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/product4.png" alt="Fosil me3 watch">
+            <h3>FOSIL ME3</h3>
+            <div class="amount">$650</div>
+            <button class="bag-button add-to-cart" type="button" data-product="FOSIL ME3" aria-label="Add Fosil me3 to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+          </article>
+
+          <article class="product-card">
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/product5.png" alt="Duchen watch">
+            <h3>DUCHEN</h3>
+            <div class="amount">$950</div>
+            <button class="bag-button add-to-cart" type="button" data-product="DUCHEN" aria-label="Add Duchen to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonial">
+      <div class="container">
+        <div class="testimonial-grid">
+          <div class="quote-box">
+            <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+            <p id="testimonialText">They are the best watches that one acquires, also they are always with the latest news and trends, with a very comfortable price and especially with the attention you receive, they are always attentive to your questions.</p>
+            <div class="date" id="testimonialDate">March 27. 2021</div>
+
+            <div class="author">
+              <img id="testimonialAvatar" src="https://i.pravatar.cc/120?img=12" alt="Lee Doe">
+              <div>
+                <strong id="testimonialName">Lee Doe</strong>
+                <span id="testimonialRole">Director of a company</span>
+              </div>
+            </div>
+
+            <div class="arrow-row">
+              <button type="button" id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+              <button type="button" id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="offset-image-right">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80" alt="Person wearing a luxury watch">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="new">
+      <div class="container">
+        <h2 class="section-title">NEW ARRIVALS</h2>
+        <div class="cards-4">
+          <article class="arrival-card">
+            <span class="new-tag">NEW</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/new1.png" alt="Longines rose watch">
+            <h3>LONGINES ROSE</h3>
+            <div class="amount">$980</div>
+          </article>
+
+          <article class="arrival-card arrival-card--highlight">
+            <span class="new-tag">NEW</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/new2.png" alt="Jazzmaster watch">
+            <h3>JAZZMASTER</h3>
+            <div class="amount">$1150</div>
+            <button class="button add-to-cart" type="button" data-product="JAZZMASTER">ADD TO CART</button>
+          </article>
+
+          <article class="arrival-card">
+            <span class="new-tag">NEW</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/new3.png" alt="Dreyfuss gold watch">
+            <h3>DREYFUSS GOLD</h3>
+            <div class="amount">$750</div>
+          </article>
+
+          <article class="arrival-card">
+            <span class="new-tag">NEW</span>
+            <img src="https://raw.githubusercontent.com/bedimcode/responsive-watches-website/main/assets/img/new4.png" alt="Portuguese rose watch">
+            <h3>PORTUGUESE ROSE</h3>
+            <div class="amount">$1590</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-wrap" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-panel">
+          <div class="newsletter-copy">
+            <h2 id="newsletter-title">Subscribe Our<br>Newsletter</h2>
+            <p>Don't miss out on your discounts. Subscribe to our email newsletter to get the best offers, discounts, coupons, gifts and much more.</p>
+          </div>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="field">
+              <label class="sr-only" for="email">Email</label>
+              <input id="email" type="email" placeholder="Enter your email" required>
+              <button type="submit">SUBSCRIBE</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <h3>Our information</h3>
+          <ul>
+            <li>1234 - Peru</li>
+            <li>La Libertad 43210</li>
+            <li>123-456-789</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="#home">Support Center</a></li>
+            <li><a href="#home">Customer Support</a></li>
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#home">Copy Right</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Product</h3>
+          <ul>
+            <li>Road bikes</li>
+            <li>Mountain bikes</li>
+            <li>Electric</li>
+            <li>Accesories</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Social</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer-copy">&copy; Bedimcode. All rigths reserved</div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <h2>My Cart</h2>
+      <button type="button" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-drawer__body" id="cartItems">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-drawer__footer">
+      <span>Total Items</span>
+      <strong id="cartTotal">0</strong>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
